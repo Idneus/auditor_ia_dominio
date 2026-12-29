@@ -1,0 +1,32 @@
+# Ambientes virtuais e Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Segredos e variáveis de ambiente
+.env
+*.env
+!.env.example
+
+# Estado local, bancos e logs de execução
+state.json
+*.db
+*.sqlite
+*.sqlite3
+logs/
+relatorios/
+pendentes/
+importacao_manual/
+lote_teste_webhook/
+referencias_rfb/
+
+# Arquivos gerados / temporários / dados de clientes
+*.log
+*.pdf
+*.zip
+*.xlsx
+*.xls
+*.xml
+teste/
